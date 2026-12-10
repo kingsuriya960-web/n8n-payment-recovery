@@ -518,4 +518,6 @@
       ]
     },
     "Cancel Subscription": { "main": [[{ "node": "Notify Sales - Escalation", "type": "main", "index": 0 }]] },
-    "Notify Sales - Escalation": { "main": [[{ "node": "Update
+    "Notify Sales - Escalation": { "main": [[{ "node": "Update CRM - Churned", "type": "main", "index": 0 }]] }
+  }
+}
