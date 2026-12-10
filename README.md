@@ -13,6 +13,16 @@ Autonomous payment recovery engine leveraging Stripe Webhooks, AI-powered dunnin
 
 ---
 
+## 🎬 Demo
+
+[**Watch the 81-second walkthrough**](./demo/walkthrough.mp4) — a failed invoice runs through the whole recovery cascade, step by step.
+
+<video src="./demo/walkthrough.mp4" controls width="100%"></video>
+
+The video follows one failed Stripe invoice through the real workflow JSON in this repo. You watch the webhook fire, the idempotency guard, each of the four checkpoints, the SMS and Slack reminders, and the final escalation or cancellation — with the payload and each node's result on screen.
+
+---
+
 ## ⚡ Workflow Visual Architecture
 ```xml
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 180" width="100%">
